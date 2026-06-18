@@ -7,7 +7,7 @@ const RecipesComponent = (props) => {
   return (
     <div>
       <h1>RecipesComponent</h1>
-      <table class="table">
+      <table className="table">
         <thead>
           <tr>
             <th scope="col">ID</th>
@@ -18,7 +18,7 @@ const RecipesComponent = (props) => {
         <tbody>
           {recipes.map((r) => {
             return (
-              <tr>
+              <tr key={r.id}>
                 <td>{r.id}</td>
                 <td>{r.name}</td>
                 <td><img src={r.image} width="80"/></td>
